@@ -17,6 +17,9 @@ No Matrik:
 Kursus:
 <input type="text" name="kursus"><br><br>
 
+ Pensyarah:
+<input type="text" name=" pensyarah"><br><br>
+
 Umur:
 <input type="number" name="umur"><br><br>
 
